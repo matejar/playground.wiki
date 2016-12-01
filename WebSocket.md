@@ -1,8 +1,9 @@
-System supports 2 main functions:
-- send message:
- - calls rest service to send message from web page
+System supports 3 main functionalities:
+- establishing websocket connection with backend (to open websocket session)
+- sending message:
+ - calls rest service to send message
  - rest service sends response to all active web socket sessions and at the same time puts message into redis queue
- - listener on redis queue read retrieved message and puts it into database
+ - listener on redis queue reads retrieved message and puts it into database
 - get all messages:
  - calls rest service to retrieve all sent messages from mongo database and returns them to web page
 
