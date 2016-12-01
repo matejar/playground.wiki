@@ -4,3 +4,11 @@ WebSocket with Spring Framework (Spring Boot, Spring MVC):
 
 Logging:
 - http://docs.spring.io/spring-boot/docs/current/reference/html/howto-logging.html
+
+System supports 2 main functions:
+- send message:
+-- calls rest service to send message from web page
+-- rest service sends response to all active web socket sessions and at the same time puts message into redis queue
+-- listener on redis queue read retrieved message and puts it into database
+- get all messages:
+-- calls rest service to retrieve all sent messages from mongo database and returns them to web page
