@@ -1,10 +1,3 @@
-WebSocket with Spring Framework (Spring Boot, Spring MVC):
-- http://docs.spring.io/spring/docs/current/spring-framework-reference/html/websocket.html
-- https://spring.io/guides/gs/messaging-stomp-websocket/
-
-Logging:
-- http://docs.spring.io/spring-boot/docs/current/reference/html/howto-logging.html
-
 System supports 2 main functions:
 - send message:
  - calls rest service to send message from web page
@@ -12,3 +5,18 @@ System supports 2 main functions:
  - listener on redis queue read retrieved message and puts it into database
 - get all messages:
  - calls rest service to retrieve all sent messages from mongo database and returns them to web page
+
+Techologies used:
+- Spring MVC
+- SpringBoot
+- WebSocket
+- MongoDB
+- Redis messaging/queues
+- Thymeleaf
+
+WebSocket with Spring Framework (Spring Boot, Spring MVC):
+- http://docs.spring.io/spring/docs/current/spring-framework-reference/html/websocket.html
+- https://spring.io/guides/gs/messaging-stomp-websocket/
+
+Logging:
+- http://docs.spring.io/spring-boot/docs/current/reference/html/howto-logging.html
